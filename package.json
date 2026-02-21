@@ -1,0 +1,11 @@
+{
+  "name": "changesets-practice",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.30.0",
+  "scripts": {
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish"
+  }
+}
